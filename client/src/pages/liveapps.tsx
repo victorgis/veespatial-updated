@@ -20,6 +20,7 @@ import { useEffect } from "react";
 import Seo from "@/components/seo";
 import Heraldsnation from "../../assets/images/heraldsnation.png";
 import Chalet from "../../assets/images/chalet.png";
+import MultipayAfrica from "../../assets/images/multipay-africa.png";
 
 const liveApps = {
   chrome: [
@@ -43,6 +44,15 @@ const liveApps = {
     },
   ],
   mobile: [
+    {
+      title: "MultiPay Africa",
+      description:
+        "Cross-border bill payments and agent network across 8 African markets for TV subscriptions, electricity meters, airtime, broadband, and exam e-PINs.",
+      image: MultipayAfrica,
+      technologies: ["React Native", "Expo", "Supabase", "TypeScript", "Flutterwave"],
+      webpage: "https://precisegislabs.com/multipay-africa",
+      downloads: "iOS & Android",
+    },
     {
       title: "HeraldsNation",
       description:
@@ -188,6 +198,8 @@ const liveApps = {
 const techColors = {
   "React Native": "bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200",
   Expo: "bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200",
+  Supabase: "bg-emerald-100 dark:bg-emerald-900 text-emerald-800 dark:text-emerald-200",
+  Flutterwave: "bg-amber-100 dark:bg-amber-900 text-amber-800 dark:text-amber-200",
   ArcGISPro: "bg-purple-100 dark:bg-purple-900 text-purple-800 dark:text-purple-200",
   Firebase: "bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200",
   "Gmail Integration": "bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200",
